@@ -14,7 +14,10 @@ body:
       options:
         - 稳定版 / Stable
         - P2.4-N Beta
-        - 两版均试过 / Both
+        - P2.5 对照版 / Reference
+        - P2.6-C 规则先行 / Rules first
+        - P2.6-D 审美先行 / Look first
+        - 多个版本（请在下方注明） / Multiple versions (specify below)
         - 其他或不确定 / Other or unsure
     validations:
       required: true

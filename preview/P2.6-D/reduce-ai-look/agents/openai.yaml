@@ -1,0 +1,13 @@
+interface:
+  display_name: 留白 · Liubai
+  short_description: 图片去 AI 味，减少细节堆砌、塑料质感和摆拍感，保留原有风格
+  default_prompt: 请用 $reduce-ai-look 修改这张图，保留主体和构图，减轻最抢眼的人工痕迹，让画面自然耐看。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,59 @@
+name: 留白反馈 / Liubai feedback
+description: 反馈改留判断、成图效果或副作用。Share an edit decision, result or side effect.
+title: "[Liubai] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        原图更好、结果差不多或没有出图也欢迎反馈。公开 Issue 请去除个人信息，图片只上传有权公开分享的内容。
+        Feedback is welcome even if you preferred the original, saw little difference or skipped rendering. Issues are public. Remove personal details and share only images you have permission to publish.
+  - type: dropdown
+    id: version
+    attributes:
+      label: 使用版本 / Version
+      options:
+        - 稳定版 / Stable
+        - P2.4-N Beta
+        - 两版均试过 / Both
+        - 其他或不确定 / Other or unsure
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: 助手与图像模型 / Assistant and image model
+      description: 如果知道版本号，也请写上。Include versions if known.
+  - type: textarea
+    id: request
+    attributes:
+      label: 用途和原始请求 / Intended use and original request
+      description: 请注明想保留的内容。Mention anything you wanted to keep.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 改留判断与自然度 / Decision and naturalness
+      description: 你希望改还是留？助手做了什么？哪处更自然或更生硬？Did you want an edit? What did the assistant do? What looks more or less natural?
+    validations:
+      required: true
+  - type: textarea
+    id: preservation
+    attributes:
+      label: 保留项与副作用 / Preservation and side effects
+      description: 主体、构图和画风保留得怎样？有误改或漏改吗？Did the subject, composition and style survive? What changed unnecessarily or was missed?
+  - type: dropdown
+    id: comparison
+    attributes:
+      label: 与同图直接请求编辑相比 / Compared with a direct edit of the same image
+      options:
+        - 未对比或未出图 / No comparison or no render
+        - 更喜欢留白 / Prefer Liubai
+        - 更喜欢直接编辑 / Prefer the direct edit
+        - 差不多 / About the same
+        - 更喜欢原图 / Prefer the original
+  - type: textarea
+    id: examples
+    attributes:
+      label: 可选图片 / Optional images
+      description: 请标注原图、版本和直接编辑结果。Label the original, each version and any direct edit.
